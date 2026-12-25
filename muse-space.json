@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "影音格式转换台",
+  "version": "1.0.0",
+  "category": "开发者",
+  "tags": [
+    "格式转换",
+    "音频处理",
+    "视频处理",
+    "本地转码"
+  ],
+  "summary": "音视频本地转格式裁剪，转换结果存档案库",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

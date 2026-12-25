@@ -1,0 +1,8 @@
+{
+  "description": "上传音视频转多格式存档",
+  "entry": "client/dist/index.html",
+  "name": "影音格式转换台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "media-converter"
+}
